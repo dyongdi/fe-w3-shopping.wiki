@@ -48,3 +48,9 @@
 
 4. Also consider Node-Sass is deprecated and they won’t add new features.
 **Node-Sass는 폐지됐고 새로운 기능을 업데이트 안해준다는 것을 기억하셈~!**
+
+<br>
+
+# 트랜스파일 설정하기
+
+[poiemaweb](https://poiemaweb.com/sass-basics)에 잘 나와있어서 보고 따라했다. scss 파일을 수정하면 그 파일을 트랜스파일링 한 css 파일도 같이 수정되도록 설정해놓았다. `package.json`이 참 신기하구만! 그리고 `npm run build:sass` 명령어를 쓰니까 css 파일로 딱 바뀌는데 (신기..🥺) extension이 꼭 필요하나? 이 생각이 들었다. 사실 다른 컴파일러나 익스텐션 아직 안 깔아보긴 했다. ㅎ ㅎ
